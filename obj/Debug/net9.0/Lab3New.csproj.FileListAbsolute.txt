@@ -1,5 +1,11 @@
 /Users/anastasiiabobko/Lab3/Lab3New/bin/Debug/net9.0/appsettings.Development.json
 /Users/anastasiiabobko/Lab3/Lab3New/bin/Debug/net9.0/appsettings.json
+/Users/anastasiiabobko/Lab3/Lab3New/bin/Debug/net9.0/test/bin/Debug/net9.0/Lab3New.Tests.deps.json
+/Users/anastasiiabobko/Lab3/Lab3New/bin/Debug/net9.0/test/bin/Debug/net9.0/Lab3New.Tests.runtimeconfig.json
+/Users/anastasiiabobko/Lab3/Lab3New/bin/Debug/net9.0/test/obj/Debug/net9.0/Lab3New.Tests.sourcelink.json
+/Users/anastasiiabobko/Lab3/Lab3New/bin/Debug/net9.0/test/obj/Lab3New.Tests.csproj.nuget.dgspec.json
+/Users/anastasiiabobko/Lab3/Lab3New/bin/Debug/net9.0/test/obj/project.assets.json
+/Users/anastasiiabobko/Lab3/Lab3New/bin/Debug/net9.0/Lab3New.staticwebassets.runtime.json
 /Users/anastasiiabobko/Lab3/Lab3New/bin/Debug/net9.0/Lab3New.staticwebassets.endpoints.json
 /Users/anastasiiabobko/Lab3/Lab3New/bin/Debug/net9.0/Lab3New
 /Users/anastasiiabobko/Lab3/Lab3New/bin/Debug/net9.0/Lab3New.deps.json
@@ -128,10 +134,14 @@
 /Users/anastasiiabobko/Lab3/Lab3New/obj/Debug/net9.0/Lab3New.csproj.CoreCompileInputs.cache
 /Users/anastasiiabobko/Lab3/Lab3New/obj/Debug/net9.0/Lab3New.MvcApplicationPartsAssemblyInfo.cs
 /Users/anastasiiabobko/Lab3/Lab3New/obj/Debug/net9.0/Lab3New.MvcApplicationPartsAssemblyInfo.cache
+/Users/anastasiiabobko/Lab3/Lab3New/obj/Debug/net9.0/Lab3New.sourcelink.json
 /Users/anastasiiabobko/Lab3/Lab3New/obj/Debug/net9.0/rjimswa.dswa.cache.json
 /Users/anastasiiabobko/Lab3/Lab3New/obj/Debug/net9.0/rjsmrazor.dswa.cache.json
 /Users/anastasiiabobko/Lab3/Lab3New/obj/Debug/net9.0/rjsmcshtml.dswa.cache.json
 /Users/anastasiiabobko/Lab3/Lab3New/obj/Debug/net9.0/scopedcss/bundle/Lab3New.styles.css
+/Users/anastasiiabobko/Lab3/Lab3New/obj/Debug/net9.0/compressed/1bqx7243oz-okf0at0va9.gz
+/Users/anastasiiabobko/Lab3/Lab3New/obj/Debug/net9.0/compressed/7gugd3twks-aps5uqv17u.gz
+/Users/anastasiiabobko/Lab3/Lab3New/obj/Debug/net9.0/compressed/62ysr5lfch-wy1zzk2c1c.gz
 /Users/anastasiiabobko/Lab3/Lab3New/obj/Debug/net9.0/staticwebassets.build.json
 /Users/anastasiiabobko/Lab3/Lab3New/obj/Debug/net9.0/staticwebassets.build.json.cache
 /Users/anastasiiabobko/Lab3/Lab3New/obj/Debug/net9.0/staticwebassets.development.json
@@ -142,7 +152,3 @@
 /Users/anastasiiabobko/Lab3/Lab3New/obj/Debug/net9.0/Lab3New.pdb
 /Users/anastasiiabobko/Lab3/Lab3New/obj/Debug/net9.0/Lab3New.genruntimeconfig.cache
 /Users/anastasiiabobko/Lab3/Lab3New/obj/Debug/net9.0/ref/Lab3New.dll
-/Users/anastasiiabobko/Lab3/Lab3New/bin/Debug/net9.0/Lab3New.staticwebassets.runtime.json
-/Users/anastasiiabobko/Lab3/Lab3New/obj/Debug/net9.0/compressed/1bqx7243oz-okf0at0va9.gz
-/Users/anastasiiabobko/Lab3/Lab3New/obj/Debug/net9.0/compressed/7gugd3twks-aps5uqv17u.gz
-/Users/anastasiiabobko/Lab3/Lab3New/obj/Debug/net9.0/compressed/62ysr5lfch-wy1zzk2c1c.gz
